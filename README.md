@@ -35,6 +35,7 @@ This section is generated automatically from my public GitHub repositories. Repo
 <!-- AUTO-REPOSITORIES:START -->
 | Repository | Description | Language | ⭐ Stars | Last updated |
 |---|---|---:|---:|---|
+| [**business-ontology-layer**](https://github.com/Chaman4211/business-ontology-layer) | An open-source semantic business ontology and knowledge graph layer for AI agents. | Python | 0 | 08 Dec 2026 |
 | [**self-attention-from-scratch**](https://github.com/Chaman4211/self-attention-from-scratch) | Self-Attention and Causal Multi-Head Attention implemented using Python and NumPy | Jupyter Notebook | 0 | 26 Nov 2026 |
 | [**RestroMind**](https://github.com/Chaman4211/RestroMind) | RestroMind is an AI-powered restaurant management platform that combines table monitoring, customer orderin... | Python | 0 | 24 Nov 2026 |
 | [**enterprise-agentic-rag-system**](https://github.com/Chaman4211/enterprise-agentic-rag-system) | Enterprise Agentic RAG System using LangGraph, ChromaDB and FastAPI | Python | 0 | 06 Dec 2026 |
@@ -44,7 +45,7 @@ This section is generated automatically from my public GitHub repositories. Repo
 | [**Quick-First-Aid**](https://github.com/Chaman4211/Quick-First-Aid) | Quick First Aid - AI emergency medical assistant. Instant SOS, location sharing, AI symptom checker, pill s... | TypeScript | 1 | 01 Mar 2026 |
 | [**LLM-Chat-App**](https://github.com/Chaman4211/LLM-Chat-App) | LLM Chat Application with Flutter & Flask | Dart | 1 | 21 May 2025 |
 
-<sub>Automatically refreshed: 08 Dec 2026, 18:28 UTC · Showing 8 public, non-fork, non-archived repositories.</sub>
+<sub>Automatically refreshed: 09 Dec 2026, 11:24 UTC · Showing 9 public, non-fork, non-archived repositories.</sub>
 <!-- AUTO-REPOSITORIES:END -->
 
 ## ⭐ Featured Repositories
