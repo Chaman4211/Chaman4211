@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import json
 import os
-import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -30,11 +29,11 @@ def fetch_repositories() -> list[dict]:
     with urllib.request.urlopen(request, timeout=30) as response:
         repositories = json.loads(response.read().decode("utf-8"))
 
-    # Keep the portfolio focused on original, active public repositories.
+    # Include every active public repository, including forks.
+    # The Type column distinguishes forks from original repositories.
     return [
         repo for repo in repositories
-        if not repo.get("fork") and not repo.get("archived")
-        and repo.get("name") != USERNAME
+        if not repo.get("archived") and repo.get("name") != USERNAME
     ]
 
 
@@ -43,8 +42,8 @@ def build_section(repositories: list[dict]) -> str:
         return "_No public project repositories were returned by the GitHub API._"
 
     rows = [
-        "| Repository | Description | Language | ⭐ Stars | Last updated |",
-        "|---|---|---:|---:|---|",
+        "| Repository | Type | Description | Language | ⭐ Stars | Last updated |",
+        "|---|---|---|---:|---:|---|",
     ]
     for repo in repositories:
         name = repo["name"]
@@ -55,6 +54,7 @@ def build_section(repositories: list[dict]) -> str:
             description = description[:107].rstrip() + "..."
         language = repo.get("language") or "—"
         stars = repo.get("stargazers_count", 0)
+        repository_type = "Fork" if repo.get("fork") else "Original"
         updated_at = repo.get("pushed_at") or repo.get("updated_at")
         if updated_at:
             try:
@@ -65,11 +65,11 @@ def build_section(repositories: list[dict]) -> str:
         else:
             date_text = "—"
         rows.append(
-            f"| [**{name}**]({url}) | {description} | {language} | {stars} | {date_text} |"
+            f"| [**{name}**]({url}) | {repository_type} | {description} | {language} | {stars} | {date_text} |"
         )
 
     generated_at = datetime.now(timezone.utc).strftime("%d %b %Y, %H:%M UTC")
-    return "\n".join(rows) + f"\n\n<sub>Automatically refreshed: {generated_at} · Showing {len(repositories)} public, non-fork, non-archived repositories.</sub>"
+    return "\n".join(rows) + f"\n\n<sub>Automatically refreshed: {generated_at} · Showing {len(repositories)} public, non-archived repositories; forks are identified in the Type column.</sub>"
 
 
 def main() -> None:
