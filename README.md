@@ -33,35 +33,37 @@ I enjoy working across the data-to-intelligence workflow: collecting and prepari
 This section is generated automatically from my public GitHub repositories. Repository descriptions, primary languages, stars, and last-updated dates are refreshed by GitHub Actions.
 
 <!-- AUTO-REPOSITORIES:START -->
-| Repository | Type | Description | Language | ⭐ Stars | Last updated |
-|---|---|---|---:|---:|---|
-| [**gpt2-shakespeare-bpe-gqa**](https://github.com/Chaman4211/gpt2-shakespeare-bpe-gqa) | Original | GPT-2-style language model built from scratch with custom byte-level BPE and Grouped Query Attention. | Python | 0 | 18 Dec 2026 |
-| [**enterprise-agentic-rag-system**](https://github.com/Chaman4211/enterprise-agentic-rag-system) | Original | Enterprise Agentic RAG system with LangGraph, ChromaDB, FastAPI streaming, and evaluation. | Python | 0 | 18 Dec 2026 |
-| [**business-ontology-layer**](https://github.com/Chaman4211/business-ontology-layer) | Original | Domain-independent business ontology and knowledge graph with data adapters, MCP server, and REST API. | Python | 0 | 12 Dec 2026 |
-| [**WorkSphere**](https://github.com/Chaman4211/WorkSphere) | Fork | Open-source contribution to a multi-agent workspace discovery and booking platform. | — | 0 | 13 Nov 2026 |
-| [**self-attention-from-scratch**](https://github.com/Chaman4211/self-attention-from-scratch) | Original | Scaled dot-product and causal multi-head self-attention implemented with Python and NumPy. | Jupyter Notebook | 0 | 26 Nov 2026 |
-| [**RestroMind**](https://github.com/Chaman4211/RestroMind) | Original | Restaurant operations platform with React, FastAPI, PostgreSQL, table monitoring, ordering, and analytics. | Python | 0 | 24 Nov 2026 |
-| [**flyrank-ml-internship**](https://github.com/Chaman4211/flyrank-ml-internship) | Original | Applied search intelligence internship workspace with anonymized search data and ML notebooks. | Jupyter Notebook | 0 | 29 Oct 2026 |
-| [**usgs-earthquake-data-pipeline**](https://github.com/Chaman4211/usgs-earthquake-data-pipeline) | Original | USGS earthquake ETL pipeline with data validation, SQLite storage, and scikit-learn models. | Jupyter Notebook | 0 | 22 Oct 2026 |
-| [**MaternalMind-AI**](https://github.com/Chaman4211/MaternalMind-AI) | Original | Pregnancy wellness application concept with tracking and AI-assisted emotional wellness features. | Jupyter Notebook | 1 | 15 Oct 2026 |
-| [**Quick-First-Aid**](https://github.com/Chaman4211/Quick-First-Aid) | Original | React Native and Expo first-aid guidance application with emergency tools and offline-oriented features. | TypeScript | 1 | 01 Mar 2026 |
-| [**LLM-Chat-App**](https://github.com/Chaman4211/LLM-Chat-App) | Original | Flutter chat frontend connected to a Flask API serving GPT-2 text generation. | Dart | 1 | 21 May 2025 |
+| Repository | Description | Language | ⭐ Stars | Last updated |
+|---|---|---:|---:|---|
+| [**business-ontology-layer**](https://github.com/Chaman4211/business-ontology-layer) | An open-source semantic business ontology and knowledge graph layer for AI agents. | Python | 0 | 12 Dec 2026 |
+| [**self-attention-from-scratch**](https://github.com/Chaman4211/self-attention-from-scratch) | Self-Attention and Causal Multi-Head Attention implemented using Python and NumPy | Jupyter Notebook | 0 | 26 Nov 2026 |
+| [**RestroMind**](https://github.com/Chaman4211/RestroMind) | RestroMind is an AI-powered restaurant management platform that combines table monitoring, customer orderin... | Python | 0 | 24 Nov 2026 |
+| [**enterprise-agentic-rag-system**](https://github.com/Chaman4211/enterprise-agentic-rag-system) | Enterprise Agentic RAG System using LangGraph, ChromaDB and FastAPI | Python | 0 | 12 Dec 2026 |
+| [**flyrank-ml-internship**](https://github.com/Chaman4211/flyrank-ml-internship) | Starter repo for the FlyRank ML Internship - a runnable ML pipeline on real anonymized Google Search data,... | Jupyter Notebook | 0 | 29 Oct 2026 |
+| [**usgs-earthquake-data-pipeline**](https://github.com/Chaman4211/usgs-earthquake-data-pipeline) | Earthquake data preprocessing pipeline using live USGS data, cleaning, feature engineering, and scikit-lear... | Jupyter Notebook | 0 | 22 Oct 2026 |
+| [**MaternalMind-AI**](https://github.com/Chaman4211/MaternalMind-AI) | Developed an AI-driven pregnancy wellness platform that enables mothers to track fetal development, monitor... | Jupyter Notebook | 1 | 15 Oct 2026 |
+| [**Quick-First-Aid**](https://github.com/Chaman4211/Quick-First-Aid) | Quick First Aid - AI emergency medical assistant. Instant SOS, location sharing, AI symptom checker, pill s... | TypeScript | 1 | 01 Mar 2026 |
+| [**LLM-Chat-App**](https://github.com/Chaman4211/LLM-Chat-App) | LLM Chat Application with Flutter & Flask | Dart | 1 | 21 May 2025 |
 
-<sub>Repository metadata checked against GitHub on 19 Dec 2026. Includes all 11 active public repositories; forks are identified separately.</sub>
+<sub>Automatically refreshed: 18 Dec 2026, 12:46 UTC · Showing 9 public, non-fork, non-archived repositories.</sub>
 <!-- AUTO-REPOSITORIES:END -->
 
 ## ⭐ Featured Repositories
 
+<div align="center">
+
 | Project | Focus | Repository |
 |---|---|---|
-| **Business Ontology Layer** | Ontology schemas · Knowledge graphs · YAML/JSON/CSV/PostgreSQL adapters · MCP · FastAPI REST API | [Open](https://github.com/Chaman4211/business-ontology-layer) |
-| **Enterprise Agentic RAG** | 5,965 research papers · 527,103 vector chunks · LangGraph CRAG · FastAPI SSE · evaluation | [Open](https://github.com/Chaman4211/enterprise-agentic-rag-system) |
-| **GPT-2 from Scratch** | Byte-level BPE · Decoder-only Transformer · Grouped Query Attention · PyTorch | [Open](https://github.com/Chaman4211/gpt2-shakespeare-bpe-gqa) |
-| **Self-Attention from Scratch** | Scaled dot-product attention · Causal multi-head attention · NumPy | [Open](https://github.com/Chaman4211/self-attention-from-scratch) |
-| **RestroMind** | Restaurant operations · Computer vision · QR ordering · Analytics | [Open](https://github.com/Chaman4211/RestroMind) |
-| **USGS Earthquake Pipeline** | Live data extraction · ETL · SQLite · ML evaluation | [Open](https://github.com/Chaman4211/usgs-earthquake-data-pipeline) |
-| **FlyRank ML Internship** | Search data · Feature engineering · Model evaluation · Colab | [Open](https://github.com/Chaman4211/flyrank-ml-internship) |
-| **WorkSphere** | Open-source fork · Multi-agent workspace discovery and booking | [Open](https://github.com/Chaman4211/WorkSphere) |
+| **RestroMind** | Restaurant operations · Computer Vision · Ordering · Analytics | [Open](https://github.com/Chaman4211/RestroMind) |
+| **Enterprise Agentic RAG** | Document ingestion · Data processing · Agentic retrieval roadmap | [Open](https://github.com/Chaman4211/enterprise-agentic-rag-system) |
+| **USGS Earthquake Pipeline** | Live data extraction · ETL · SQLite · Machine Learning | [Open](https://github.com/Chaman4211/usgs-earthquake-data-pipeline) |
+| **FlyRank ML Internship** | Search data analysis · Feature engineering · Model evaluation | [Open](https://github.com/Chaman4211/flyrank-ml-internship) |
+| **Quick First Aid** | React Native · Firebase · Emergency assistance concept | [Open](https://github.com/Chaman4211/Quick-First-Aid) |
+| **MaternalMind AI** | Pregnancy wellness · Emotion analysis experiments | [Open](https://github.com/Chaman4211/MaternalMind-AI) |
+| **WorkSphere** | Open-source contribution · Multi-agent workspace discovery | [Open](https://github.com/Chaman4211/WorkSphere) |
+| **LLM Chat Application** | Flutter · Flask · GPT-2 integration | [Open](https://github.com/Chaman4211/LLM-Chat-App) |
+
+</div>
 
 ## 🧰 Tech Stack
 
@@ -112,144 +114,95 @@ This section is generated automatically from my public GitHub repositories. Repo
 
 ## 🚀 Featured Projects
 
-### 01 · Business Ontology Layer
-[Repository](https://github.com/Chaman4211/business-ontology-layer)
+### 01 · RestroMind — Restaurant Intelligence Workspace
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-00A884?style=for-the-badge&logo=github)](https://github.com/Chaman4211/RestroMind)
 
-An open-source, domain-independent semantic layer that turns business data into validated, connected knowledge for applications and AI agents.
+An actively developed restaurant operations platform that brings table monitoring, customer ordering, staff workflows and business insights into one web application.
 
-- Defines entities, properties, relationships, and cardinality in YAML ontologies.
-- Validates schemas and business data with Pydantic.
-- Represents business instances and relationships using NetworkX.
-- Loads YAML, JSON, CSV, and PostgreSQL data through adapters.
-- Provides semantic search, graph traversal, path discovery, and business-context queries.
-- Exposes read-only tools through an MCP server and offers a FastAPI REST API.
+- **Table and camera monitoring:** configurable table zones, camera/video processing, person detection and tracking, and estimated occupancy states.
+- **Cleaning operations:** cleaning-required alerts, staff task acknowledgement and cleaning confirmation.
+- **Digital ordering:** QR-based menus, item customization, shared-table ordering and customer order tracking.
+- **Restaurant operations:** waiter/help requests, table management, payment-status tracking and staff workflows.
+- **Business analytics:** revenue and outstanding-balance views, sales trends, payment breakdowns, and PDF/CSV report exports.
+- **Customer experience:** rewards, invitation-based mini-games and restaurant Wi-Fi information.
 
-**Stack:** Python · Pydantic · PyYAML · NetworkX · MCP · FastAPI · PostgreSQL · pytest
+**Stack:** Python 3.11 · FastAPI · React 19 · TypeScript · PostgreSQL · YOLO · ByteTrack · OpenCV · Docker · Pytest
+
+<sub>Project status: actively developed. Computer-vision accuracy and camera workflows still require validation in real restaurant environments; payment status is not automatically verified by a payment gateway.</sub>
 
 ### 02 · Enterprise Agentic RAG System
-[Repository](https://github.com/Chaman4211/enterprise-agentic-rag-system)
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/Chaman4211/enterprise-agentic-rag-system)
 
-An enterprise-oriented research-paper retrieval and agentic question-answering system developed through Parallax Labs Cohort 4, Track B.
+Building the data foundation for an enterprise-oriented document retrieval and agentic AI system.
 
-- Processed 5,965 research documents from the Common Pile arXiv dataset.
-- Built a vector index containing 527,103 chunks with 384-dimensional embeddings.
-- Uses Sentence Transformers and ChromaDB for semantic retrieval.
-- Implements tool-using agents, structured Pydantic tools, guardrails, and a LangGraph Corrective RAG workflow.
-- Provides an asynchronous FastAPI streaming endpoint using Server-Sent Events.
-- Includes an evaluation suite for retrieval quality, hallucination-related checks, tool timing, and end-to-end latency.
+- Collected 6,000 arXiv records and processed 5,965 valid records.
+- Built modular text preprocessing and metadata handling.
+- Added dataset validation and automated tests (10 passing at the documented milestone).
+- Planned next stages include semantic chunking, embeddings, ChromaDB, LangGraph, retrieval correction, and FastAPI streaming.
 
-**Stack:** Python · Pandas · PyArrow · Sentence Transformers · ChromaDB · LangGraph · Groq API · FastAPI · Pydantic · pytest
+**Stack:** Python · Hugging Face · Pandas · PyArrow · pytest
 
-### 03 · GPT-2 from Scratch with BPE and Grouped Query Attention
-[Repository](https://github.com/Chaman4211/gpt2-shakespeare-bpe-gqa)
+### 03 · USGS Earthquake Data Pipeline
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-3776AB?style=for-the-badge&logo=github)](https://github.com/Chaman4211/usgs-earthquake-data-pipeline)
 
-A small GPT-2-style decoder-only Transformer implemented and trained from scratch on Tiny Shakespeare.
+An end-to-end pipeline using earthquake data from the USGS feed.
 
-- Custom byte-level BPE tokenizer with a 512-token vocabulary.
-- Four Transformer layers with 256-dimensional embeddings.
-- Grouped Query Attention with 8 query heads and 2 key/value heads.
-- Training, validation, checkpointing, continued training, and temperature/top-k text generation.
-- Best documented validation loss: 2.3972 after 5,000 training iterations.
+- Data extraction, cleaning, transformation, and validation.
+- Feature engineering and leakage-aware preprocessing.
+- SQLite storage and repeatable processing.
+- Classification and regression experiments.
+- Automated tests and model evaluation.
 
-**Stack:** Python · PyTorch · NumPy · Pandas · Matplotlib · pytest
+**Stack:** Python · Pandas · Scikit-learn · SQLite · pytest
 
-*This is a small educational model trained from random initialization, not pretrained GPT-2.*
+### 04 · FlyRank ML Internship
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-FF8C00?style=for-the-badge&logo=github)](https://github.com/Chaman4211/flyrank-ml-internship)
 
-### 04 · Self-Attention from Scratch
-[Repository](https://github.com/Chaman4211/self-attention-from-scratch)
+Machine learning work focused on search-performance analysis and content refresh prioritization.
 
-An educational implementation of the core attention operations behind Transformer architectures.
+- Exploratory data analysis and feature engineering.
+- Client-held-out validation.
+- Logistic Regression compared with a rule-based baseline.
+- Ranking metrics and human-review recommendations.
 
-- Query, Key, and Value projections.
-- Scaled dot-product attention and softmax normalization.
-- Causal masking to prevent attending to future tokens.
-- Multi-head attention, head concatenation, and output projection.
-- Attention-weight visualization and notebook-based experiments.
+**Stack:** Python · Pandas · Scikit-learn
 
-**Stack:** Python · NumPy · Matplotlib · Jupyter Notebook
+### 05 · AI Powered Quick First Aid
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-E53935?style=for-the-badge&logo=github)](https://github.com/Chaman4211/Quick-First-Aid)
 
-### 05 · RestroMind
-[Repository](https://github.com/Chaman4211/RestroMind)
+A cross-platform mobile application concept for accessible first-aid assistance.
 
-An actively developed restaurant operations workspace combining a React frontend, FastAPI backend, and PostgreSQL.
+- Emergency SOS and emergency contacts.
+- First-aid guidance and nearby facility discovery.
+- AI chat and voice-assistance integrations.
+- GPS-based features and medicine-scanning integration.
 
-- Table configuration, camera sources, video processing, person detection, tracking, and occupancy estimation.
-- QR-based menus, customer ordering, order tracking, and payment-status records.
-- Staff coordination, cleaning workflows, service requests, and alerts.
-- Restaurant analytics, sales trends, payment breakdowns, and report exports.
-- Rewards, invitations, games, and restaurant Wi-Fi settings.
+**Stack:** React Native · Expo · TypeScript · Firebase · AI APIs
 
-**Stack:** Python · FastAPI · React 19 · TypeScript · PostgreSQL · SQLAlchemy · YOLO · ByteTrack · OpenCV · Docker · pytest
+### 06 · MaternalMind AI
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-E879A0?style=for-the-badge&logo=github)](https://github.com/Chaman4211/MaternalMind-AI)
 
-*Camera accuracy and production deployment still require real-world validation.*
+An AI-assisted pregnancy wellness project.
 
-### 06 · USGS Earthquake Data Pipeline
-[Repository](https://github.com/Chaman4211/usgs-earthquake-data-pipeline)
-
-An end-to-end data engineering and machine learning project using the USGS earthquake GeoJSON feed.
-
-- Extracts live earthquake records and validates incoming data.
-- Cleans and transforms records with Pandas and NumPy.
-- Builds model features while guarding against target leakage.
-- Loads processed records into SQLite.
-- Trains magnitude-regression and significant-earthquake-classification models.
-- Evaluates models against dummy baselines and includes pytest coverage.
-
-**Stack:** Python · Pandas · NumPy · scikit-learn · SQLite · Joblib · pytest
-
-### 07 · FlyRank ML Internship
-[Repository](https://github.com/Chaman4211/flyrank-ml-internship)
-
-An internship workspace and runnable learning pipeline for applied search intelligence using anonymized Google Search data.
-
-- Includes Colab-ready notebooks and weekly assignment notebooks.
-- Provides a reference pipeline for feature preparation, baseline creation, model training, evaluation, and PDF reporting.
-- Uses anonymized starter data and documents safe data-use practices.
-- Demonstrates a ranking-oriented content-review workflow with a reported Precision@50 improvement over a rule-based baseline in the bundled sample.
-
-**Stack:** Python · Pandas · scikit-learn · Jupyter · Google Colab
-
-*This repository is an internship starter/workspace; results should be interpreted in the context of its sample dataset and assignment material.*
-
-### 08 · WorkSphere — Open-Source Contribution
-[Repository](https://github.com/Chaman4211/WorkSphere) · [Upstream project](https://github.com/SatyamPandey-07/WorkSphere) · [Live demo](https://work-sphere-one.vercel.app/)
-
-A fork of a community project for multi-agent discovery and booking of work-friendly spaces such as cafés, coworking spaces, and libraries. Its README describes ranking spaces using Wi-Fi, power outlets, noise, and seating availability.
-
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · Prisma · PostgreSQL · PartyKit
-
-*Listed as a fork/contribution, not an independently owned original project.*
-
-### 09 · Quick First Aid
-[Repository](https://github.com/Chaman4211/Quick-First-Aid)
-
-A React Native and Expo mobile application project focused on accessible first-aid information and emergency assistance.
-
-- Step-by-step first-aid guidance and educational content.
-- Emergency contacts and quick-call actions.
-- Nearby emergency-service discovery.
-- Offline access to essential educational content and accessibility-oriented features.
-
-**Stack:** React Native · Expo · TypeScript
-
-### 10 · MaternalMind AI
-[Repository](https://github.com/Chaman4211/MaternalMind-AI)
-
-A pregnancy wellness application project with features described for tracking and supportive tools.
-
-- Week-by-week pregnancy and baby-development information.
-- Symptom, nutrition, exercise, and wellness tracking.
-- Journal and mood-tracking concepts.
-- Text- and voice-based emotion-analysis features.
+- Pregnancy wellness and information features.
+- Emotion analysis experiments.
+- Tracking and supportive wellness tools.
 
 **Stack:** Python · Streamlit · TensorFlow · PyTorch · SQLite · Docker
 
-### 11 · LLM Chat Application
-[Repository](https://github.com/Chaman4211/LLM-Chat-App)
+### 07 · LLM Chat Application
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-7952B3?style=for-the-badge&logo=github)](https://github.com/Chaman4211/LLM-Chat-App)
 
-A simple Flutter chat application connected to a Python Flask API that serves GPT-2 text generation through Hugging Face Transformers.
+A Flutter chat application connected to a GPT-2 model through a Flask REST API.
 
-**Stack:** Flutter · Dart · Python · Flask · Transformers · GPT-2
+**Stack:** Flutter · Dart · Python · Flask · GPT-2 · Hugging Face
+
+### 08 · WorkSphere — Multi-Agent Workspace Discovery
+[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-0A84FF?style=for-the-badge&logo=github)](https://github.com/Chaman4211/WorkSphere) [![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-Visit-238636?style=for-the-badge&logo=vercel)](https://work-sphere-one.vercel.app/)
+
+An open-source community project for discovering and booking work-friendly spaces such as cafés, coworking spaces and libraries. The platform describes a multi-agent approach to ranking spaces using factors such as Wi-Fi, seating, power outlets and noise.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · Prisma · PostgreSQL · PartyKit
 
 ## 📊 GitHub Analytics
 
@@ -258,21 +211,9 @@ A simple Flutter chat application connected to a Python Flask API that serves GP
   <img height="170" src="https://streak-stats.demolab.com?user=Chaman4211&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
   <br/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaman4211&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
-</div>
-
-### Contribution Activity
-
-<div align="center">
-  <a href="https://github.com/Chaman4211">
-    <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Chaman4211&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
-  </a>
   <br/>
-  <a href="https://ghchart.rshah.org/6C63FF/Chaman4211">
-    <img width="96%" src="https://ghchart.rshah.org/6C63FF/Chaman4211" alt="GitHub contribution calendar chart"/>
-  </a>
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Chaman4211&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
 </div>
-
-<sub>The line graph uses the current canonical Activity Graph deployment; the contribution-calendar image is an alternate visualization. If one external image service is unavailable, the other may still render.</sub>
 
 ## 🏆 Project Milestones
 
