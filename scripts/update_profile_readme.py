@@ -82,6 +82,12 @@ def fetch_open_source_contributions() -> list[dict]:
             if owner.lower() == USERNAME.lower():
                 continue
 
+            pull_url = (
+                f"{repository_api_url}/pulls/{item.get('number')}"
+            )
+            pull_details = api_get(pull_url)
+            if not isinstance(pull_details, dict):
+                raise RuntimeError("Unexpected response while reading pull request.")
             contributions.append({
                 "title": item.get("title") or "Merged contribution",
                 "url": item.get("html_url", ""),
@@ -89,7 +95,7 @@ def fetch_open_source_contributions() -> list[dict]:
                 "repository_url": repository_api_url.replace(
                     f"{API_ROOT}/repos/", "https://github.com/"
                 ),
-                "merged_at": item.get("closed_at"),
+                "merged_at": pull_details.get("merged_at"),
                 "number": item.get("number"),
             })
 
