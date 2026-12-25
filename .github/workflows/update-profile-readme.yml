@@ -1,8 +1,7 @@
-name: Update Live Profile Repository Portfolio
+name: Update Profile README
 
 on:
   schedule:
-    # Poll GitHub every 5 minutes for commits and new public repositories.
     - cron: "*/5 * * * *"
   workflow_dispatch:
   push:
@@ -30,9 +29,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Refresh repository portfolio
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Refresh repository portfolio and external contributions
         run: python scripts/update_profile_readme.py
 
       - name: Commit updated README
@@ -44,5 +41,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git commit -m "chore: refresh live repository portfolio"
+          git commit -m "chore: refresh profile README"
           git push
