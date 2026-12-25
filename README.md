@@ -273,7 +273,7 @@ An open-source community project for discovering and booking work-friendly space
   </a>
   <br/>
   <a href="https://github.com/Chaman4211">
-    <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Chaman4211&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
+    <img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Chaman4211&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
   </a>
 
   <sub>Live cards are provided by GitHub Stats Extended, Streak Stats, and Activity Graph. Public repository activity is shown; private contribution details may not be included.</sub>
