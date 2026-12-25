@@ -35,8 +35,8 @@ This section is generated automatically from my public GitHub repositories. Repo
 <!-- AUTO-REPOSITORIES:START -->
 | Repository | Description | Language | ⭐ Stars | Last updated |
 |---|---|---:|---:|---|
-| [**enterprise-agentic-rag-system**](https://github.com/Chaman4211/enterprise-agentic-rag-system) | An enterprise Agentic RAG system that searches research papers, evaluates retrieved evidence, rewrites quer... | Python | 0 | 22 Dec 2026 |
-| [**resume-matcher-ai**](https://github.com/Chaman4211/resume-matcher-ai) | Reproducible AI-powered resume and job matching system | Python | 0 | 18 Dec 2026 |
+| [**enterprise-agentic-rag-system**](https://github.com/Chaman4211/enterprise-agentic-rag-system) | An enterprise Agentic RAG system that searches research papers, evaluates retrieved evidence, rewrites quer... | Python | 0 | 25 Dec 2026 |
+| [**resume-matcher-ai**](https://github.com/Chaman4211/resume-matcher-ai) | Reproducible AI-powered resume and job matching system | Python | 0 | 25 Dec 2026 |
 | [**gpt2-shakespeare-bpe-gqa**](https://github.com/Chaman4211/gpt2-shakespeare-bpe-gqa) | GPT-2-style language model built from scratch with custom byte-level BPE tokenization and Grouped Query Att... | Python | 0 | 18 Dec 2026 |
 | [**business-ontology-layer**](https://github.com/Chaman4211/business-ontology-layer) | An open-source semantic business ontology and knowledge graph layer for AI agents. | Python | 0 | 12 Dec 2026 |
 | [**self-attention-from-scratch**](https://github.com/Chaman4211/self-attention-from-scratch) | Self-Attention and Causal Multi-Head Attention implemented using Python and NumPy | Jupyter Notebook | 0 | 26 Nov 2026 |
@@ -47,7 +47,7 @@ This section is generated automatically from my public GitHub repositories. Repo
 | [**Quick-First-Aid**](https://github.com/Chaman4211/Quick-First-Aid) | Quick First Aid - AI emergency medical assistant. Instant SOS, location sharing, AI symptom checker, pill s... | TypeScript | 1 | 01 Mar 2026 |
 | [**LLM-Chat-App**](https://github.com/Chaman4211/LLM-Chat-App) | LLM Chat Application with Flutter & Flask | Dart | 1 | 21 May 2025 |
 
-<sub>Automatically refreshed: 25 Dec 2026, 13:48 UTC · Showing 11 public, non-fork, non-archived repositories.</sub>
+<sub>Automatically refreshed: 25 Dec 2026, 19:37 UTC · Showing 11 public, non-fork, non-archived repositories.</sub>
 <!-- AUTO-REPOSITORIES:END -->
 
 ## ⭐ Featured Repositories
