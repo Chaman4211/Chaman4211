@@ -57,7 +57,10 @@ This section is generated automatically from my public GitHub repositories. Repo
 | Project | Focus | Repository |
 |---|---|---|
 | **RestroMind** | Restaurant operations · Computer Vision · Ordering · Analytics | [Open](https://github.com/Chaman4211/RestroMind) |
-| **Enterprise Agentic RAG** | Document ingestion · Data processing · Agentic retrieval roadmap | [Open](https://github.com/Chaman4211/enterprise-agentic-rag-system) |
+| **Enterprise Agentic RAG** | LangGraph CRAG · ChromaDB · FastAPI streaming · Evaluation · CI | [Open](https://github.com/Chaman4211/enterprise-agentic-rag-system) |
+| **Resume Matcher AI** | Real-world resume/job dataset · Skill taxonomy · Resume parsing · Matching pipeline | [Open](https://github.com/Chaman4211/resume-matcher-ai) |
+| **Business Ontology Layer** | Knowledge graphs · Data adapters · MCP tools · FastAPI REST API | [Open](https://github.com/Chaman4211/business-ontology-layer) |
+| **GPT-2 Shakespeare BPE-GQA** | GPT-2 from scratch · Byte-level BPE · Grouped Query Attention · CPU training | [Open](https://github.com/Chaman4211/gpt2-shakespeare-bpe-gqa) |
 | **USGS Earthquake Pipeline** | Live data extraction · ETL · SQLite · Machine Learning | [Open](https://github.com/Chaman4211/usgs-earthquake-data-pipeline) |
 | **FlyRank ML Internship** | Search data analysis · Feature engineering · Model evaluation | [Open](https://github.com/Chaman4211/flyrank-ml-internship) |
 | **Quick First Aid** | React Native · Firebase · Emergency assistance concept | [Open](https://github.com/Chaman4211/Quick-First-Aid) |
@@ -135,16 +138,56 @@ An actively developed restaurant operations platform that brings table monitorin
 ### 02 · Enterprise Agentic RAG System
 [![Repository](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/Chaman4211/enterprise-agentic-rag-system)
 
-Building the data foundation for an enterprise-oriented document retrieval and agentic AI system.
+An end-to-end research assistant built with corrective Retrieval-Augmented Generation, LangGraph, ChromaDB, and Groq-hosted language models.
 
-- Collected 6,000 arXiv records and processed 5,965 valid records.
-- Built modular text preprocessing and metadata handling.
-- Added dataset validation and automated tests (10 passing at the documented milestone).
-- Planned next stages include semantic chunking, embeddings, ChromaDB, LangGraph, retrieval correction, and FastAPI streaming.
+- Processes an academic research corpus with 5,928 verified records.
+- Uses semantic retrieval, evidence grading, query rewriting, and bounded corrective retrieval cycles.
+- Provides research tools, multi-turn graph checkpointing, and evidence-grounded responses with fallback handling.
+- Exposes FastAPI REST and Server-Sent Events streaming endpoints, alongside an interactive CLI demo.
+- Includes an evaluation suite, GitHub Actions CI, Ruff linting, Mypy checks, and 194 passing automated tests.
 
-**Stack:** Python · Hugging Face · Pandas · PyArrow · pytest
+**Stack:** Python 3.11 · LangGraph · ChromaDB · Sentence Transformers · FastAPI · Groq · pytest · Ruff · Mypy
 
-### 03 · USGS Earthquake Data Pipeline
+### 03 · Business Ontology Layer
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-2F81F7?style=for-the-badge&logo=github)](https://github.com/Chaman4211/business-ontology-layer)
+
+A reusable semantic business layer that converts structured business data into validated knowledge graphs and exposes business context to AI agents.
+
+- Defines domain-independent ontologies with Pydantic validation.
+- Builds and queries NetworkX business knowledge graphs.
+- Supports YAML, JSON, CSV, and PostgreSQL data adapters.
+- Exposes eight read-only MCP tools for agent interoperability.
+- Includes a FastAPI REST API for ontology, entities, instances, semantic search, graph traversal, and context.
+- 102 automated tests passing, with Ruff checks and MCP stdio integration coverage.
+
+**Stack:** Python · Pydantic · NetworkX · MCP · FastAPI · Pytest · Ruff
+
+### 04 · Resume Matcher AI
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github)](https://github.com/Chaman4211/resume-matcher-ai)
+
+A machine-learning project for processing resumes and job descriptions, extracting skills, and developing explainable candidate–job matching.
+
+- Uses the Hugging Face med2425/resume-job-fit-merged-v1 dataset with 93,733 resume/job pairs.
+- Includes reproducible dataset loading, schema validation, and preprocessing.
+- Implements a resume skill taxonomy and normalization workflow.
+- Tracks data quality, class imbalance, possible leakage, and limitations of AI-generated labels.
+- Under active development, following a staged internship roadmap.
+
+**Stack:** Python 3.11 · Pandas · PyArrow · Hugging Face Datasets · pytest
+
+### 05 · GPT-2 Shakespeare BPE-GQA
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-7952B3?style=for-the-badge&logo=github)](https://github.com/Chaman4211/gpt2-shakespeare-bpe-gqa)
+
+A GPT-2-style language model implemented from scratch and trained on Shakespeare text, with custom byte-level BPE tokenization and Grouped Query Attention.
+
+- Implements a custom byte-level BPE tokenizer.
+- Builds a decoder-only GPT architecture with Grouped Query Attention.
+- Experiments with CPU-focused training and continued training.
+- Includes reproducible training and text-generation workflows.
+
+**Stack:** Python · PyTorch · NumPy · Custom BPE · Grouped Query Attention
+
+### 06 · USGS Earthquake Data Pipeline
 [![Repository](https://img.shields.io/badge/VIEW%20PROJECT-3776AB?style=for-the-badge&logo=github)](https://github.com/Chaman4211/usgs-earthquake-data-pipeline)
 
 An end-to-end pipeline using earthquake data from the USGS feed.
@@ -157,7 +200,7 @@ An end-to-end pipeline using earthquake data from the USGS feed.
 
 **Stack:** Python · Pandas · Scikit-learn · SQLite · pytest
 
-### 04 · FlyRank ML Internship
+### 07 · FlyRank ML Internship
 [![Repository](https://img.shields.io/badge/VIEW%20PROJECT-FF8C00?style=for-the-badge&logo=github)](https://github.com/Chaman4211/flyrank-ml-internship)
 
 Machine learning work focused on search-performance analysis and content refresh prioritization.
@@ -169,7 +212,7 @@ Machine learning work focused on search-performance analysis and content refresh
 
 **Stack:** Python · Pandas · Scikit-learn
 
-### 05 · AI Powered Quick First Aid
+### 08 · AI Powered Quick First Aid
 [![Repository](https://img.shields.io/badge/VIEW%20PROJECT-E53935?style=for-the-badge&logo=github)](https://github.com/Chaman4211/Quick-First-Aid)
 
 A cross-platform mobile application concept for accessible first-aid assistance.
@@ -181,7 +224,7 @@ A cross-platform mobile application concept for accessible first-aid assistance.
 
 **Stack:** React Native · Expo · TypeScript · Firebase · AI APIs
 
-### 06 · MaternalMind AI
+### 09 · MaternalMind AI
 [![Repository](https://img.shields.io/badge/VIEW%20PROJECT-E879A0?style=for-the-badge&logo=github)](https://github.com/Chaman4211/MaternalMind-AI)
 
 An AI-assisted pregnancy wellness project.
@@ -192,14 +235,14 @@ An AI-assisted pregnancy wellness project.
 
 **Stack:** Python · Streamlit · TensorFlow · PyTorch · SQLite · Docker
 
-### 07 · LLM Chat Application
+### 10 · LLM Chat Application
 [![Repository](https://img.shields.io/badge/VIEW%20PROJECT-7952B3?style=for-the-badge&logo=github)](https://github.com/Chaman4211/LLM-Chat-App)
 
 A Flutter chat application connected to a GPT-2 model through a Flask REST API.
 
 **Stack:** Flutter · Dart · Python · Flask · GPT-2 · Hugging Face
 
-### 08 · WorkSphere — Multi-Agent Workspace Discovery
+### 11 · WorkSphere — Multi-Agent Workspace Discovery
 [![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-0A84FF?style=for-the-badge&logo=github)](https://github.com/Chaman4211/WorkSphere) [![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-Visit-238636?style=for-the-badge&logo=vercel)](https://work-sphere-one.vercel.app/)
 
 An open-source community project for discovering and booking work-friendly spaces such as cafés, coworking spaces and libraries. The platform describes a multi-agent approach to ranking spaces using factors such as Wi-Fi, seating, power outlets and noise.
@@ -223,8 +266,10 @@ An open-source community project for discovering and booking work-friendly space
 
 | 🌍 Milestone | 🚀 Project |
 |---|---|
-| **5,965 processed records** | [Enterprise Agentic RAG](https://github.com/Chaman4211/enterprise-agentic-rag-system) |
-| **10 automated tests passing** at the documented milestone | [Enterprise Agentic RAG](https://github.com/Chaman4211/enterprise-agentic-rag-system) |
+| **5,928 processed research records** | [Enterprise Agentic RAG](https://github.com/Chaman4211/enterprise-agentic-rag-system) |
+| **194 automated tests passing** | [Enterprise Agentic RAG](https://github.com/Chaman4211/enterprise-agentic-rag-system) |
+| **102 automated tests passing** | [Business Ontology Layer](https://github.com/Chaman4211/business-ontology-layer) |
+| **93,733 resume/job pairs** in the primary dataset | [Resume Matcher AI](https://github.com/Chaman4211/resume-matcher-ai) |
 | **23 automated tests passing** | [USGS Earthquake Data Pipeline](https://github.com/Chaman4211/usgs-earthquake-data-pipeline) |
 | **Client-held-out model evaluation** | [FlyRank ML Internship](https://github.com/Chaman4211/flyrank-ml-internship) |
 
