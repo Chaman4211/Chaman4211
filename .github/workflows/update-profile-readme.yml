@@ -1,9 +1,9 @@
-name: Update Profile Repository Portfolio
+name: Update Live Profile Repository Portfolio
 
 on:
   schedule:
-    # Refresh every 6 hours so changes in other public repositories appear automatically.
-    - cron: "17 */6 * * *"
+    # Poll GitHub every 5 minutes for commits and new public repositories.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
