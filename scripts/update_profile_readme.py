@@ -11,6 +11,7 @@ from pathlib import Path
 
 USERNAME = "Chaman4211"
 README_PATH = Path("README.md")
+CONTRIBUTION_CACHE_PATH = Path("data/open_source_contributions.json")
 REPOSITORY_START = "<!-- AUTO-REPOSITORIES:START -->"
 REPOSITORY_END = "<!-- AUTO-REPOSITORIES:END -->"
 CONTRIBUTION_START = "<!-- AUTO-OPEN-SOURCE:START -->"
@@ -58,7 +59,15 @@ def fetch_repositories() -> list[dict]:
 
 
 def fetch_open_source_contributions() -> list[dict]:
-    """Find merged PRs authored by the user outside their own repositories."""
+    """Find external merged PRs and cache details to limit API requests."""
+    if CONTRIBUTION_CACHE_PATH.exists():
+        cached_items = json.loads(
+            CONTRIBUTION_CACHE_PATH.read_text(encoding="utf-8")
+        )
+    else:
+        cached_items = []
+    cache = {item["url"]: item for item in cached_items}
+
     contributions = []
     for page in range(1, 11):
         query = urllib.parse.urlencode({
@@ -82,20 +91,28 @@ def fetch_open_source_contributions() -> list[dict]:
             if owner.lower() == USERNAME.lower():
                 continue
 
-            pull_url = (
-                f"{repository_api_url}/pulls/{item.get('number')}"
-            )
-            pull_details = api_get(pull_url)
-            if not isinstance(pull_details, dict):
-                raise RuntimeError("Unexpected response while reading pull request.")
+            pull_url = item.get("html_url", "")
+            previous = cache.get(pull_url)
+            merged_at = previous.get("merged_at") if previous else None
+            if not merged_at:
+                pull_api_url = (
+                    f"{repository_api_url}/pulls/{item.get('number')}"
+                )
+                pull_details = api_get(pull_api_url)
+                if not isinstance(pull_details, dict):
+                    raise RuntimeError(
+                        "Unexpected response while reading pull request."
+                    )
+                merged_at = pull_details.get("merged_at")
+
             contributions.append({
                 "title": item.get("title") or "Merged contribution",
-                "url": item.get("html_url", ""),
+                "url": pull_url,
                 "repository": repository,
                 "repository_url": repository_api_url.replace(
                     f"{API_ROOT}/repos/", "https://github.com/"
                 ),
-                "merged_at": pull_details.get("merged_at"),
+                "merged_at": merged_at,
                 "number": item.get("number"),
             })
 
@@ -104,6 +121,11 @@ def fetch_open_source_contributions() -> list[dict]:
 
     contributions.sort(
         key=lambda item: item.get("merged_at") or "", reverse=True
+    )
+    CONTRIBUTION_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    CONTRIBUTION_CACHE_PATH.write_text(
+        json.dumps(contributions, indent=2, ensure_ascii=False) + "\\n",
+        encoding="utf-8",
     )
     return contributions
 
