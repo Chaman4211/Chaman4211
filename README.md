@@ -114,28 +114,66 @@ Merged pull requests I've contributed to in public repositories maintained by ot
 
 **Development & Testing:** FastAPI · Flask · REST APIs · Streamlit · React Native · Flutter · PostgreSQL · MySQL · SQLite · pytest · Ruff · Mypy · Postman · GitHub Actions · Google Colab · Kaggle
 
-## 💼 Experience & Practical Learning
+## 💼 Experience
 
-| Organization | Role | Period |
-|---|---|---|
-| Parallax Labs | AI/ML Engineer Intern | Nov 2026 – Present |
-| Bigbrains | Artificial Intelligence Intern | Aug 2026 – Present |
-| FlyRank AI | Machine Learning Engineering Intern | Jul – Oct 2026 |
-| NIAI–NAVTTC / NETSOL | AI/ML Trainee | Sep 2026 – Present |
+### AI/ML Engineer Intern — Parallax Labs
+**Remote · Nov 2026 – Dec 2026**
 
-### Selected Work
+- Completed a six-week remote AI/ML engineering internship (Cohort 4, Track B: Autonomous Agentic Systems).
+- Developed an Enterprise Agentic RAG system covering document retrieval, ChromaDB vector storage, LLM integration, and context-aware response generation.
+- Indexed **527,103 chunks** from **5,965 arXiv papers**, with an observed average retrieval latency of **8.42 ms** in the project benchmark.
+- Implemented LLM function calling, Pydantic-validated tools, input guardrails, and automated tests.
+- Applied modular architecture, technical documentation, and Git/GitHub workflows; incorporated technical review feedback and completed weekly engineering deliverables.
+- Received a **Certificate of Completion** and a **Letter of Recommendation**.
+- **Project:** [Enterprise Agentic RAG System](https://github.com/Chaman4211/enterprise-agentic-rag-system)
 
-**FlyRank AI — Content Refresh Prioritization**
-- Explored search-performance data and developed preprocessing and feature-engineering workflows.
-- Compared a Logistic Regression model with a rule-based baseline.
-- Used client-held-out validation and ranking metrics including Average Precision and Precision@K.
-- Produced ranked review recommendations intended to support human decision-making.
+### AI/ML Intern — NETSOL Technologies Pakistan
+**Nov 2026 · Two-week internship**
 
-**Parallax Labs**
-- Selected for a remote AI/ML engineering internship with structured mentorship and practical assignments.
+Completed a two-week internship and delivered two technical projects:
 
-**Bigbrains & NIAI–NAVTTC / NETSOL**
-- Continuing practical learning and project work in artificial intelligence and machine learning.
+**GPT-2 from Scratch — Shakespeare, BPE & GQA**
+- Built a GPT-2-style decoder-only Transformer in Python and PyTorch, trained on the Tiny Shakespeare dataset.
+- Implemented byte-pair encoding (BPE) tokenization and Grouped Query Attention (GQA).
+- Worked on causal attention, model training, validation loss, checkpointing, text generation, and component testing.
+- **Project:** [GPT-2 Shakespeare BPE-GQA](https://github.com/Chaman4211/gpt2-shakespeare-bpe-gqa)
+
+**Business Ontology Layer**
+- Developed a business ontology layer representing entities, attributes, and relationships using knowledge graphs, semantic querying, and schema validation.
+- Implemented adapters for structured data sources and exposed business context to AI agents through Model Context Protocol (MCP) tools.
+- **Project:** [Business Ontology Layer](https://github.com/Chaman4211/business-ontology-layer)
+
+### Artificial Intelligence Intern — Bigbrains
+**Remote · Aug 2026 – Present**
+
+- Working as an Artificial Intelligence Intern, gaining practical exposure to AI development and real-world AI tasks.
+
+### Machine Learning Engineering Intern — FlyRank AI
+**Remote · Jul 2026 – Oct 2026**
+
+- Applied machine learning to search-performance data for content refresh prioritization through exploratory data analysis, preprocessing, and feature engineering.
+- Built a Logistic Regression model and compared it against a rule-based baseline using client-held-out validation.
+- Evaluated results with Average Precision and Precision@K.
+- Created a ranked content review framework with reason codes to support human-reviewed decisions.
+- Prepared technical documentation covering methodology, results, limitations, and recommendations.
+- **Project:** [FlyRank ML Internship](https://github.com/Chaman4211/flyrank-ml-internship)
+
+### AI/ML Trainee — NIAI–NAVTTC / NETSOL Institute of AI, NETSOL Technologies Pakistan
+**Sep 2026 – Dec 2026 · 12-week, 144-hour program**
+
+- Completed training in mathematics, statistics, Python, data preprocessing, ETL pipelines, and machine learning.
+- Covered neural networks (CNNs, RNNs, and Transformers), MLOps, explainable AI, and generative AI, alongside weekly soft-skills sessions.
+- Built a USGS earthquake data pipeline and the RestroMind capstone project.
+- Used Git, GitHub, and Jira for project development and collaboration.
+
+## 🧰 Technical Skills
+
+- **Programming & Data:** Python, SQL, PostgreSQL, MySQL, SQLite, Pandas, NumPy, data analysis, data modeling, ETL pipelines, data cleaning, exploratory data analysis (EDA).
+- **AI & Machine Learning:** PyTorch, TensorFlow, Scikit-learn, machine learning, deep learning, NLP, neural networks, Transformer models, LLMs, generative AI, model training and evaluation, feature engineering, computer vision (YOLO).
+- **LLM & Agentic Systems:** RAG, agentic AI, ChromaDB, knowledge graphs, ontology engineering, MCP, tokenization, BPE, GQA, LLM function calling, Hugging Face.
+- **Backend & APIs:** FastAPI, Flask, REST APIs, WebSockets, JWT authentication.
+- **Engineering & Tools:** Git, GitHub, Linux/Ubuntu, modular software architecture, pytest, Pydantic, NetworkX, Docker, Jupyter Notebook, Google Colab, Anaconda, VS Code, Postman, Jira, Streamlit.
+- **Application Development:** React, React Native, Expo, Firebase Firestore.
 
 ## 🚀 Featured Projects
 
