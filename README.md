@@ -74,25 +74,33 @@ This section is generated automatically from my public GitHub repositories. Repo
 
 <div align="center">
 
-**Languages**
+**Programming Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=python,js,ts,dart,html,css&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,dart,html,css&theme=dark" alt="Python, JavaScript, TypeScript, Dart, HTML and CSS"/>
 
-**Data, AI & Machine Learning**
+**Data Engineering & Databases**
 <br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,mysql,sqlite&theme=dark" alt="Data and machine learning tools"/>
+<img src="https://skillicons.dev/icons?i=pandas,numpy,postgres,mysql,sqlite&theme=dark" alt="Pandas, NumPy, PostgreSQL, MySQL and SQLite"/>
 
-**Backend & Application Development**
+**AI, Machine Learning & LLMs**
 <br/>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,react,firebase,docker&theme=dark" alt="Backend and application tools"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn and OpenCV"/>
 
-**Developer Tools**
+**Backend, APIs & Application Development**
 <br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Developer tools"/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,react,firebase,docker&theme=dark" alt="FastAPI, Flask, React, Firebase and Docker"/>
+
+**Developer Tools & Platforms**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode,anaconda,jupyter&theme=dark" alt="Git, GitHub, Linux, Ubuntu, VS Code, Anaconda and Jupyter"/>
 
 </div>
 
-**Also working with:** Pandas · NumPy · Scikit-learn · Hugging Face · Streamlit · SQL · ETL · Data Cleaning · Feature Engineering · NLP · REST APIs · Jupyter · pytest · Postman
+**Data Engineering:** SQL · ETL · Data Cleaning · Data Validation · Feature Engineering · PyArrow · Apache Spark / PySpark (basics)
+
+**AI / ML & NLP:** Hugging Face Transformers · GPT-2 · Agentic RAG · LangGraph · ChromaDB · MCP · Sentence Transformers · Pandas · NumPy · Scikit-learn · PyTorch · TensorFlow
+
+**Development & Testing:** FastAPI · Flask · REST APIs · Streamlit · React Native · Flutter · PostgreSQL · MySQL · SQLite · pytest · Ruff · Mypy · Postman · GitHub Actions · Google Colab · Kaggle
 
 ## 💼 Experience & Practical Learning
 
@@ -252,12 +260,24 @@ An open-source community project for discovering and booking work-friendly space
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Chaman4211&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=Chaman4211&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+  <a href="https://github.com/Chaman4211">
+    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Chaman4211&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics"/>
+  </a>
+  <a href="https://github.com/Chaman4211">
+    <img width="49%" src="https://streak-stats.demolab.com?user=Chaman4211&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  </a>
   <br/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaman4211&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+  <a href="https://github.com/Chaman4211">
+    <img width="55%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Chaman4211&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages"/>
+  </a>
   <br/>
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Chaman4211&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
+  <a href="https://github.com/Chaman4211">
+    <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Chaman4211&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
+  </a>
+
+  <sub>Live cards are provided by GitHub Stats Extended, Streak Stats, and Activity Graph. Public repository activity is shown; private contribution details may not be included.</sub>
+
 </div>
 
 ## 🏆 Project Milestones
