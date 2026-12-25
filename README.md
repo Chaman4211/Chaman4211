@@ -50,6 +50,18 @@ This section is generated automatically from my public GitHub repositories. Repo
 <sub>Automatically refreshed: 25 Dec 2026, 19:37 UTC · Showing 11 public, non-fork, non-archived repositories.</sub>
 <!-- AUTO-REPOSITORIES:END -->
 
+## 🌍 Open-Source Contributions
+
+Merged pull requests I've contributed to in public repositories maintained by other people or organizations. My own repositories and their pull requests are intentionally excluded.
+
+<!-- AUTO-OPEN-SOURCE:START -->
+| Repository | Contribution | Merged |
+|---|---|---|
+| [WorkSphere](https://github.com/SatyamPandey-07/WorkSphere) | [#11327 — fix(flutter): handle Solana RPC 429 rate limits](https://github.com/SatyamPandey-07/WorkSphere/pull/11327) | 23 Dec 2026 |
+
+<sub>Automatically refreshed by GitHub Actions. New merged pull requests in external public repositories are picked up by the scheduled check.</sub>
+<!-- AUTO-OPEN-SOURCE:END -->
+
 ## ⭐ Featured Repositories
 
 <div align="center">
