@@ -36,7 +36,7 @@ This section is generated automatically from my public GitHub repositories. Repo
 | Repository | Description | Language | ⭐ Stars | Last updated |
 |---|---|---:|---:|---|
 | [**enterprise-agentic-rag-system**](https://github.com/Chaman4211/enterprise-agentic-rag-system) | An enterprise Agentic RAG system that searches research papers, evaluates retrieved evidence, rewrites quer... | Python | 0 | 25 Dec 2026 |
-| [**resume-matcher-ai**](https://github.com/Chaman4211/resume-matcher-ai) | Reproducible AI-powered resume and job matching system | Python | 0 | 27 Dec 2026 |
+| [**resume-matcher-ai**](https://github.com/Chaman4211/resume-matcher-ai) | Reproducible AI-powered resume and job matching system | Python | 0 | 28 Dec 2026 |
 | [**gpt2-shakespeare-bpe-gqa**](https://github.com/Chaman4211/gpt2-shakespeare-bpe-gqa) | GPT-2-style language model built from scratch with custom byte-level BPE tokenization and Grouped Query Att... | Python | 0 | 18 Dec 2026 |
 | [**business-ontology-layer**](https://github.com/Chaman4211/business-ontology-layer) | An open-source semantic business ontology and knowledge graph layer for AI agents. | Python | 0 | 12 Dec 2026 |
 | [**self-attention-from-scratch**](https://github.com/Chaman4211/self-attention-from-scratch) | Self-Attention and Causal Multi-Head Attention implemented using Python and NumPy | Jupyter Notebook | 0 | 26 Nov 2026 |
@@ -47,7 +47,7 @@ This section is generated automatically from my public GitHub repositories. Repo
 | [**Quick-First-Aid**](https://github.com/Chaman4211/Quick-First-Aid) | Quick First Aid - AI emergency medical assistant. Instant SOS, location sharing, AI symptom checker, pill s... | TypeScript | 1 | 01 Mar 2026 |
 | [**LLM-Chat-App**](https://github.com/Chaman4211/LLM-Chat-App) | LLM Chat Application with Flutter & Flask | Dart | 1 | 21 May 2025 |
 
-<sub>Automatically refreshed: 28 Dec 2026, 07:35 UTC · Showing 11 public, non-fork, non-archived repositories.</sub>
+<sub>Automatically refreshed: 28 Dec 2026, 18:08 UTC · Showing 11 public, non-fork, non-archived repositories.</sub>
 <!-- AUTO-REPOSITORIES:END -->
 
 ## 🌍 Open-Source Contributions
@@ -59,7 +59,7 @@ Merged pull requests I've contributed to in public repositories maintained by ot
 |---|---|---|
 | [WorkSphere](https://github.com/SatyamPandey-07/WorkSphere) | [#11327 — fix(flutter): handle Solana RPC 429 rate limits (closes #11325)](https://github.com/SatyamPandey-07/WorkSphere/pull/11327) | 23 Dec 2026 |
 
-<sub>Automatically refreshed: 28 Dec 2026, 07:35 UTC · 1 merged pull request(s) in public repositories owned by others. Contributions to @Chaman4211's own repositories are excluded.</sub>
+<sub>Automatically refreshed: 28 Dec 2026, 18:08 UTC · 1 merged pull request(s) in public repositories owned by others. Contributions to @Chaman4211's own repositories are excluded.</sub>
 <!-- AUTO-OPEN-SOURCE:END -->
 
 ## ⭐ Featured Repositories
